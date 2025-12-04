@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Professional Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Md Affan</div>
+                <ul>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="hero section-padding">
+            <div class="container">
+                <h1>👋 Hello, I'm Md Affan</h1>
+                <p class="subtitle">A passionate Web Developer and IOT Enthusiast focused on clean, responsive design
+                    and intuitive user experiences.</p>
+                <a href="#projects" class="cta-button">View My Work</a>
+            </div>
+        </section>
+
+        <section id="skills" class="section-padding light-bg">
+            <div class="container">
+                <h2>🛠️ Core Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">HTML5</div>
+                    <div class="skill-card">CSS3</div>
+                    <div class="skill-card">JavaScript</div>
+                    <div class="skill-card">Responsive Design</div>
+                    <div class="skill-card">Bootstrap</div>
+                    <div class="skill-card">Git Version Control</div>
+                    <div class="skill-card">IOT</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-padding">
+            <div class="container">
+                <h2>💡 Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Quizeon</h3>
+                        <p>Quizeon is a full-stack, A web application designed to help users learn through
+                            interactive, domain-specific quizzes. It includes a fully functional User Interface and an
+                            advanced Admin Dashboard built using the MVC architecture with clean, maintainable code.
+                            Quizeon demonstrates skills in backend development, database design, frontend integration,
+                            and admin-level control — ideal for job and internship applications.
+                        </p>
+                        <a href="#" target="_blank" class="project-link">View Demo</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Smart Irrigation System using ESP32 and Blynk</h3>
+                        <p>This project creates an automated irrigation system that intelligently waters plants based on
+                            real-time soil moisture levels. It also monitors ambient temperature, humidity, and
+                            reservoir water level. The system can be controlled and monitored remotely via the Blynk IoT
+                            platform on a smartphone.</p>
+                        <a href="#" target="_blank" class="project-link">View Demo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding light-bg">
+            <div class="container">
+                <h2>📧 Get In Touch</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="6" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Md Affan | Designed with HTML & CSS</p>
+        </div>
+    </footer>
+</body>
+
+</html>
